@@ -1,0 +1,6 @@
+{
+  "name": "Happy Birthday Utari",
+  "description": "An interactive, personalized birthday web experience for Utari with music, photo memories, a heartfelt letter, starry night sky, and floating animations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
